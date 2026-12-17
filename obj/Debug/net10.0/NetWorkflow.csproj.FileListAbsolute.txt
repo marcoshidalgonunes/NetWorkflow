@@ -1,0 +1,14 @@
+/home/marcos/source/NetWorkflow/bin/Debug/net10.0/NetWorkflow
+/home/marcos/source/NetWorkflow/bin/Debug/net10.0/NetWorkflow.deps.json
+/home/marcos/source/NetWorkflow/bin/Debug/net10.0/NetWorkflow.runtimeconfig.json
+/home/marcos/source/NetWorkflow/bin/Debug/net10.0/NetWorkflow.dll
+/home/marcos/source/NetWorkflow/bin/Debug/net10.0/NetWorkflow.pdb
+/home/marcos/source/NetWorkflow/obj/Debug/net10.0/NetWorkflow.GeneratedMSBuildEditorConfig.editorconfig
+/home/marcos/source/NetWorkflow/obj/Debug/net10.0/NetWorkflow.AssemblyInfoInputs.cache
+/home/marcos/source/NetWorkflow/obj/Debug/net10.0/NetWorkflow.AssemblyInfo.cs
+/home/marcos/source/NetWorkflow/obj/Debug/net10.0/NetWorkflow.csproj.CoreCompileInputs.cache
+/home/marcos/source/NetWorkflow/obj/Debug/net10.0/NetWorkflow.dll
+/home/marcos/source/NetWorkflow/obj/Debug/net10.0/refint/NetWorkflow.dll
+/home/marcos/source/NetWorkflow/obj/Debug/net10.0/NetWorkflow.pdb
+/home/marcos/source/NetWorkflow/obj/Debug/net10.0/NetWorkflow.genruntimeconfig.cache
+/home/marcos/source/NetWorkflow/obj/Debug/net10.0/ref/NetWorkflow.dll
