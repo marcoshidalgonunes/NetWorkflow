@@ -20,6 +20,8 @@ public class ValidatorStep<TDto> : IPipeline<TDto>
         else
         {
             item.Status = "Invalid";
+            Console.WriteLine(
+                $"Executed step '{Name}' set item status {item.Status}");
             return false;
         }
     }

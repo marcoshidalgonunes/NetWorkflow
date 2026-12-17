@@ -12,14 +12,18 @@ public class ItemPipelineService<TItem>(IEnumerable<IPipeline<TItem>> steps) : I
 
     public bool Execute(TItem item)
     {
-        bool processed = false;
+        bool processed = true;
+        int index = 0;
 
-        foreach (var step in _steps)
+        bool ExecuteStep(IPipeline<TItem> step)
+        {
+            return step.Execute(item);
+        }
+
+        while (index < _steps.Count && (processed = ExecuteStep(_steps[index++])))
         {
             Console.WriteLine(
-                $"Executing step: {step.Name} for item '{item.Name}' with status {item.Status}");
-
-            processed = step.Execute(item);
+                $"Executed step '{_steps[index - 1].Name}' for item '{item.Name}' with status {item.Status}");
         }
 
         return processed;

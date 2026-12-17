@@ -11,7 +11,6 @@ IEnumerable<IPipeline<Item>> steps =
 
 var pipeline = new ItemPipelineService<Item>(steps);
 
-var item = new Item { Name = "Sample Item", Status = "New" };
+var item = new Item { Name = "Example item", Status = "New" };
 pipeline.Execute(item);
 
-Console.WriteLine($"Item '{item.Name}' processed with status '{item.Status}'");
